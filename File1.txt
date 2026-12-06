@@ -1,6 +1,5 @@
-<<<<<<< HEAD
 testing line
-commit test
+untesting line
 456
 =======
 123
